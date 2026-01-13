@@ -1,2 +1,2 @@
 # App-To-do-List
-App para gerenciar tarefas do mésticas
+App para gerenciar tarefas domésticas
